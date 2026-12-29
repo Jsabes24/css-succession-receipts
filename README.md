@@ -66,8 +66,8 @@ can build a conforming seat from the spec and corpus alone, without touching any
 The format is deliberately public so third parties can implement independent
 verifiers. Everything needed is here: the specs define the canonical forms and check
 algorithms (including the byte-level serialization rules — Go `encoding/json`-compatible
-escaping, order-preserving payload re-serialization, an RFC 8785-coinciding canonical
-form), and the [conformance corpus](./corpus/) tells you whether you got it right: a
+escaping, order-preserving payload re-serialization, a canonical form
+equal to RFC 8785 within a stated subset), and the [conformance corpus](./corpus/) tells you whether you got it right: a
 conforming implementation **accepts every golden vector and rejects every tamper case
 at the named check**. If your implementation passes every corpus case, it verifies
 real CSS evidence.
@@ -75,6 +75,13 @@ real CSS evidence.
 The corpus is the substrate of the planned **"Succession Verified"** conformance
 program for third-party verifier implementations (mark reserved — see
 [NOTICE](./NOTICE)).
+
+## Independent checks
+
+[INDEPENDENT-CHECKS.md](./INDEPENDENT-CHECKS.md) logs what people outside Continuity
+Laboratories have checked, mapped or cited, with a link and the limits of each. In
+November 2026 the Agent Evidence Conformance Matrix wrote its own reader from the spec text and
+agreed with all 25 Authority-Handoff Receipt cases it ran.
 
 ## Internet-Drafts
 
